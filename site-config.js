@@ -24,7 +24,7 @@ window.DF_CONFIG = {
     // { label: "Upcoming", text: "Blood Donation Camp · 26 January · Janakalyan Blood Centre, Nashik", link: "events.html" },
   ],
 
-  formEndpoint: "https://script.google.com/macros/s/AKfycbwl6F2vtUjKTjLl3NbJFTFr8rUhw-ZKPxovAjdGxWhFa-QJbScCRp48GwFvwssJcmh6FA/exec",
+  formEndpoint: "https://script.google.com/macros/s/AKfycbwIBKUGUr4haB9ziHusFjuww11kukr1_o551U9filT9nasBzvLQNr-50z6-mDsoBItlWg/exec",
 
   orgEmail: "divyafoundation.nsk@gmail.com",
 };
